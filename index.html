@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ramo AI — WhatsApp AI assistants for real estate &amp; clinics</title>
-<meta name="description" content="Ramo AI builds WhatsApp AI assistants for real-estate brokers and clinics: replies in under 30 seconds, books site visits and appointments, sends reminders, follows up automatically and sends the owner a daily report.">
+<title>Ramo Technologies — WhatsApp AI assistants for real estate &amp; clinics</title>
+<meta name="description" content="Ramo Technologies builds WhatsApp AI assistants for real-estate brokers and clinics: replies within seconds in any language, books site visits and appointments, sends reminders, follows up automatically and sends the owner a daily report.">
 <meta name="theme-color" content="#0b0c1c">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ramo AI — Every enquiry answered in 30 seconds">
+<meta property="og:title" content="Ramo Technologies — Every enquiry answered in seconds">
 <meta property="og:description" content="WhatsApp AI assistants for real-estate brokers and clinics. Instant replies, bookings, reminders, follow-ups and a daily report for the owner.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236366f1'/%3E%3Cstop offset='1' stop-color='%2314b8a6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 46V18h14c6 0 9.6 3.4 9.6 8.4 0 3.8-2.2 6.6-5.6 7.8L44.4 46h-6.8l-5.8-11H26v11zm6-16.4h7.6c2.4 0 4-1.3 4-3.2s-1.6-3.2-4-3.2H26z' fill='%23fff'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -72,6 +72,7 @@
   .logo { display: inline-flex; align-items: center; gap: 11px; color: #fff; text-decoration: none; font-weight: 800; font-size: 21px; letter-spacing: -.01em; }
   .logo-mark { width: 34px; height: 34px; border-radius: 10px; background: var(--grad-solid); display: grid; place-items: center; box-shadow: 0 6px 18px -6px rgba(99,102,241,.8); }
   .logo-mark svg { width: 18px; height: 18px; }
+  .logo .lt { font-weight: 500; color: #b9bdd6; }
   .nav-links { display: flex; gap: 28px; margin-left: auto; }
   .nav-links a { color: #c4c7dc; text-decoration: none; font-weight: 600; font-size: 15px; transition: color .15s; }
   .nav-links a:hover { color: #fff; }
@@ -98,9 +99,17 @@
 
   /* phone mock */
   .visual { position: relative; width: 100%; max-width: 400px; margin: 0 auto; padding: 18px 0; }
-  .phone { position: relative; border-radius: 40px; padding: 10px; background: linear-gradient(160deg, #2a2d4a, #11132a); box-shadow: 0 40px 90px -30px rgba(0,0,0,.8), inset 0 0 0 1px rgba(255,255,255,.08); }
-  .screen { border-radius: 31px; overflow: hidden; background: #efeae2; }
-  .chat-head { display: flex; align-items: center; gap: 11px; padding: 14px 16px; background: #1f2937; color: #fff; }
+  .phone { position: relative; border-radius: 48px; padding: 9px; background: linear-gradient(160deg, #3b3e58, #15162b 60%); box-shadow: 0 40px 90px -30px rgba(0,0,0,.8), inset 0 0 0 1.5px rgba(255,255,255,.12), inset 0 0 0 4px #0c0d1a; }
+  .phone::before, .phone::after { content: ""; position: absolute; width: 3px; background: linear-gradient(#3b3e58, #23253b); }
+  .phone::before { left: -3px; top: 118px; height: 44px; border-radius: 3px 0 0 3px; box-shadow: 0 60px 0 #2c2e46; }
+  .phone::after { right: -3px; top: 150px; height: 74px; border-radius: 0 3px 3px 0; }
+  .screen { position: relative; border-radius: 40px; overflow: hidden; background: #efeae2; }
+  .screen::after { content: ""; display: block; width: 36%; height: 5px; border-radius: 3px; background: rgba(17,27,33,.35); margin: 0 auto 9px; }
+  .status { position: relative; display: flex; align-items: center; justify-content: space-between; height: 40px; padding: 4px 26px 0 30px; background: #1f2937; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .01em; }
+  .island { position: absolute; left: 50%; top: 9px; transform: translateX(-50%); width: 88px; height: 25px; border-radius: 20px; background: #000; }
+  .sys { display: inline-flex; align-items: center; gap: 5px; }
+  .sys svg { height: 11px; width: auto; fill: currentColor; }
+  .chat-head { display: flex; align-items: center; gap: 11px; padding: 8px 16px 12px; background: #1f2937; color: #fff; }
   .avatar { width: 36px; height: 36px; border-radius: 50%; background: var(--grad-solid); display: grid; place-items: center; font-weight: 800; font-size: 14px; flex: none; }
   .chat-head b { display: block; font-size: 14.5px; line-height: 1.25; }
   .chat-head small { color: #86efac; font-size: 12px; }
@@ -117,7 +126,7 @@
   .float .ic { width: 32px; height: 32px; border-radius: 10px; display: grid; place-items: center; font-size: 16px; flex: none; }
   .float b { display: block; font-size: 13.5px; }
   .float small { color: var(--muted); }
-  .f1 { top: -10px; left: -52px; }
+  .f1 { top: -34px; left: -44px; }
   .f1 .ic { background: #fef3c7; }
   .f2 { top: 64%; right: -60px; animation-delay: -2s; }
   .f2 .ic { background: #fee2e2; }
@@ -318,9 +327,9 @@
 
 <header class="nav" id="nav">
   <div class="wrap nav-inner">
-    <a class="logo" href="#top" aria-label="Ramo AI home">
+    <a class="logo" href="#top" aria-label="Ramo Technologies home">
       <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-      Ramo AI
+      <span>Ramo <span class="lt">Technologies</span></span>
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#real-estate">Real estate</a>
@@ -352,8 +361,8 @@
   <div class="wrap hero-inner">
     <div>
       <span class="pill"><b>NEW</b> WhatsApp AI for real estate &amp; clinics</span>
-      <h1>Every enquiry answered in <span class="serif grad-text">30 seconds.</span></h1>
-      <p class="lead">Ramo AI builds WhatsApp assistants for real-estate brokers and clinics. They reply instantly, book site visits and appointments, send reminders, follow up automatically, and send the owner a report every evening.</p>
+      <h1>Every enquiry answered <span class="serif grad-text">in seconds.</span></h1>
+      <p class="lead">Ramo Technologies builds WhatsApp assistants for real-estate brokers and clinics. They reply instantly in your customer's own language, book site visits and appointments, send reminders, follow up automatically, and send the owner a report every evening.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="mailto:radheymohangulati65@gmail.com?subject=Free%20call%20with%20Ramo%20AI&amp;body=Hi%20Radhey%2C%0A%0AMy%20business%3A%20%0AWhat%20I%20want%20to%20automate%3A%20%0ABest%20time%20to%20call%3A%20">
           Book a free call
@@ -370,8 +379,9 @@
     <div class="visual" aria-label="Example: an AI assistant answering a property enquiry on WhatsApp">
       <div class="phone">
         <div class="screen">
+          <div class="status"><span>11:42</span><i class="island" aria-hidden="true"></i><span class="sys" aria-hidden="true"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 8.9a3.4 3.4 0 0 1 4.8 0z"/><path d="M3.4 6.8a6.5 6.5 0 0 1 9.2 0l-1.3 1.3a4.7 4.7 0 0 0-6.6 0z"/><path d="M1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.3 1.3a7.8 7.8 0 0 0-11 0z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="24" y="4" width="1.6" height="4" rx=".8" opacity=".45"/></svg></span></div>
           <div class="chat-head">
-            <span class="avatar">R</span>
+            <span class="avatar">B</span>
             <div><b>Your Business</b><small>AI assistant · online</small></div>
           </div>
           <div class="chat">
@@ -390,10 +400,10 @@
 
   <div class="trust">
     <div class="wrap trust-inner">
-      <div><span class="ti">⚡</span>Replies in under 30 seconds</div>
-      <div><span class="ti">🗣️</span>English · हिंदी · Hinglish</div>
+      <div><span class="ti">⚡</span>Replies within seconds</div>
+      <div><span class="ti">🌐</span>Any language: हिंदी, English &amp; more</div>
       <div><span class="ti">💬</span>Works on WhatsApp</div>
-      <div><span class="ti">🚀</span>Live in about a week</div>
+      <div><span class="ti">🚀</span>Live in 2–3 weeks</div>
     </div>
   </div>
 </div>
@@ -425,7 +435,7 @@
     </div>
     <div class="fix reveal">
       <span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-      <span>Ramo AI handles all of this automatically on WhatsApp, so your team can focus on closing deals and looking after patients.</span>
+      <span>Ramo Technologies handles all of this automatically on WhatsApp, so your team can focus on closing deals and looking after patients.</span>
     </div>
   </div>
 </section>
@@ -444,7 +454,7 @@
         <span class="badge">FLAGSHIP</span>
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
         <h3>Lead-to-Site-Visit Engine</h3>
-        <p>A lead comes in, and the assistant replies on WhatsApp in under 30 seconds.</p>
+        <p>A lead comes in, and the assistant replies on WhatsApp within seconds.</p>
         <ul>
           <li>Sends your project brochure</li>
           <li>Asks budget, BHK, location and timing</li>
@@ -484,7 +494,7 @@
         <h3>Everything on one screen, and on your phone every evening.</h3>
         <p>See every lead, its score and the reason for it, booked visits and who needs a call back. The same summary reaches the owner on WhatsApp every evening.</p>
         <a class="btn btn-dark" href="mailto:radheymohangulati65@gmail.com?subject=Live%20demo%20-%20Real%20estate%20assistant">
-          Ask for a live demo
+          Book a demo call
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -555,6 +565,7 @@
       <div class="visual light reveal" aria-label="Example: an AI receptionist booking a clinic appointment on WhatsApp">
         <div class="phone">
           <div class="screen">
+            <div class="status"><span>4:12</span><i class="island" aria-hidden="true"></i><span class="sys" aria-hidden="true"><svg viewBox="0 0 18 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg><svg viewBox="0 0 16 12"><path d="M8 11.5 5.6 8.9a3.4 3.4 0 0 1 4.8 0z"/><path d="M3.4 6.8a6.5 6.5 0 0 1 9.2 0l-1.3 1.3a4.7 4.7 0 0 0-6.6 0z"/><path d="M1.2 4.6a9.6 9.6 0 0 1 13.6 0l-1.3 1.3a7.8 7.8 0 0 0-11 0z"/></svg><svg viewBox="0 0 26 12"><rect x=".5" y=".5" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="2.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="24" y="4" width="1.6" height="4" rx=".8" opacity=".45"/></svg></span></div>
             <div class="chat-head">
               <span class="avatar">C</span>
               <div><b>Your Clinic</b><small>AI receptionist · online</small></div>
@@ -579,7 +590,7 @@
           <div><b>Never gives medical advice</b><span>Treatment and diagnosis questions always go to your doctors and staff. The assistant only shares information your clinic has approved.</span></div>
         </div>
         <a class="btn btn-dark" href="mailto:radheymohangulati65@gmail.com?subject=Live%20demo%20-%20Clinic%20assistant">
-          Ask for a clinic demo
+          Book a clinic demo
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
       </div>
@@ -606,11 +617,11 @@
 <section>
   <div class="wrap">
     <div class="head reveal">
-      <span class="eyebrow">Why Ramo AI</span>
+      <span class="eyebrow">Why Ramo Technologies</span>
       <h2 class="h2">Smart technology, <span class="serif grad-text">simple experience.</span></h2>
     </div>
     <div class="grid">
-      <div class="why-item reveal"><span class="wi">🗣️</span><div><h3>Speaks your customers' language</h3><p>English, Hindi and Hinglish, even WhatsApp voice notes.</p></div></div>
+      <div class="why-item reveal"><span class="wi">🗣️</span><div><h3>Speaks your customers' language</h3><p>Hindi, English, Hinglish, Punjabi, Marathi, Tamil and many more. It even understands WhatsApp voice notes.</p></div></div>
       <div class="why-item reveal"><span class="wi">✅</span><div><h3>Only approved answers</h3><p>It answers only from information you've approved, and never makes things up.</p></div></div>
       <div class="why-item reveal"><span class="wi">🩺</span><div><h3>No medical advice, ever</h3><p>For clinics, every medical question goes straight to your staff.</p></div></div>
       <div class="why-item reveal"><span class="wi">🙋</span><div><h3>You stay in control</h3><p>See every chat and take over any conversation, anytime.</p></div></div>
@@ -629,7 +640,7 @@
     </div>
     <div class="faq">
       <details class="reveal"><summary>Do I need any technical knowledge?</summary><p>No. We set everything up for you. You keep using WhatsApp and a simple dashboard, the same way you do today.</p></details>
-      <details class="reveal"><summary>How long does it take to go live?</summary><p>Most businesses go live in about a week. We tell you the exact timeline on our first call.</p></details>
+      <details class="reveal"><summary>How long does it take to go live?</summary><p>Usually 2–3 weeks. We load your information, connect WhatsApp, test everything properly and show it to you before it goes live.</p></details>
       <details class="reveal"><summary>Will it work on WhatsApp?</summary><p>Yes. We connect your business number through Meta's official WhatsApp Business Platform, so it's safe and approved. We'll help you choose the right number.</p></details>
       <details class="reveal"><summary>Will it give medical advice to my patients?</summary><p>Never. It only shares information your clinic has approved, like timings, location and price ranges. Any medical question goes straight to your staff.</p></details>
       <details class="reveal"><summary>What if the AI doesn't know an answer?</summary><p>It never guesses. It tells the customer a team member will help, and alerts your team straight away.</p></details>
@@ -644,7 +655,7 @@
   <div class="wrap">
     <div class="cta reveal">
       <h2 class="h2">Let's turn your enquiries into <span class="serif grad-text">bookings.</span></h2>
-      <p>Book a free 20-minute call. We'll show you the assistant working for a business like yours.</p>
+      <p>Pick a time that suits you for a free 20-minute video call. We'll show you the assistant working for a business like yours.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="mailto:radheymohangulati65@gmail.com?subject=Free%20call%20with%20Ramo%20AI&amp;body=Hi%20Radhey%2C%0A%0AMy%20business%3A%20%0AWhat%20I%20want%20to%20automate%3A%20%0ABest%20time%20to%20call%3A%20">
           Book a free call
@@ -663,9 +674,9 @@
       <div class="me" aria-hidden="true">RM</div>
       <div>
         <h2>Hi, I'm Radhey Mohan 👋</h2>
-        <p>I'm an AI engineer based in Delhi. I started Ramo AI to help real-estate brokers and clinics use AI the practical way: every enquiry answered fast, fewer no-shows, and less manual work for your team.</p>
-        <p>When you work with Ramo AI, you work directly with me, from the first call to long after your assistant goes live.</p>
-        <p class="sig">Radhey Mohan · Founder, Ramo AI</p>
+        <p>I'm an AI engineer based in Delhi. I started Ramo Technologies to help real-estate brokers and clinics use AI the practical way: every enquiry answered fast, fewer no-shows, and less manual work for your team.</p>
+        <p>When you work with Ramo Technologies, you work directly with me, from the first call to long after your assistant goes live.</p>
+        <p class="sig">Radhey Mohan · Founder, Ramo Technologies</p>
       </div>
     </div>
   </div>
@@ -679,7 +690,7 @@
       <div>
         <a class="logo" href="#top">
           <span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span>
-          Ramo AI
+          <span>Ramo <span class="lt">Technologies</span></span>
         </a>
         <p>WhatsApp AI assistants for real-estate brokers and clinics. Based in Delhi, working across India.</p>
       </div>
@@ -698,15 +709,22 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 Ramo AI · Radhey Mohan, Delhi, India</span>
+      <span>© 2026 Ramo Technologies · Radhey Mohan, Delhi, India</span>
       <span>Made with care in Delhi</span>
     </div>
   </div>
 </footer>
 
 <script>
+  // Paste your Google Calendar booking-page link here. Until then, the buttons open an email to you.
+  var BOOKING_URL = "";
   (function () {
     document.body.classList.remove("no-js");
+    if (BOOKING_URL) {
+      document.querySelectorAll('a[href^="mailto:"][href*="subject="]').forEach(function (a) {
+        a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener";
+      });
+    }
     var nav = document.getElementById("nav");
     var btn = document.getElementById("menuBtn");
     function setMenu(open) {
