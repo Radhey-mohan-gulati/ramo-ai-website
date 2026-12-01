@@ -77,6 +77,13 @@
   .btn-ink { background: var(--black); color: var(--light); }
   .btn-ink:hover { transform: translateY(-2px); background: #000; }
   .btn-sm { padding: 12px 22px; font-size: 13.5px; }
+  .btn .wa-ic { width: 18px; height: 18px; }
+  .btn:hover .wa-ic { transform: none; }
+  .wa-float { position: fixed; right: 24px; bottom: 24px; z-index: 60; width: 62px; height: 62px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; text-decoration: none; box-shadow: 0 16px 36px -10px rgba(37, 211, 102, .65), 0 0 0 5px rgba(11, 11, 13, .28); transition: transform .25s ease; }
+  .wa-float:hover { transform: scale(1.07); }
+  .wa-float svg { width: 32px; height: 32px; }
+  .wa-float::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid #25d366; animation: wa-ring 2.6s ease-out infinite; }
+  @keyframes wa-ring { from { transform: scale(1); opacity: .7; } to { transform: scale(1.5); opacity: 0; } }
 
   /* nav */
   .nav { position: sticky; top: 0; z-index: 50; background: rgba(11, 11, 13, .78); backdrop-filter: saturate(140%) blur(16px); -webkit-backdrop-filter: saturate(140%) blur(16px); border-bottom: 1px solid var(--hair-d); color: var(--light); }
@@ -355,6 +362,9 @@
     .step { padding-left: 88px; }
     .foot { grid-template-columns: minmax(0, 1fr); }
     .word b { font-size: 22px; }
+    .wa-float { right: 16px; bottom: 16px; width: 56px; height: 56px; }
+    footer { padding-bottom: 96px; }
+    .wa-float svg { width: 29px; height: 29px; }
     .band { min-height: 460px; }
     .band img { object-position: 80% 55%; }
     .band::before { background: linear-gradient(180deg, rgba(11,11,13,.1) 0%, rgba(11,11,13,.35) 45%, rgba(11,11,13,.85) 100%); }
@@ -383,7 +393,7 @@
       <a href="#process">Process</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <a class="btn btn-gold btn-sm nav-cta" href="mailto:radheymohangulati65@gmail.com?subject=Free%20consultation%20-%20Ramo%20Technologies&amp;body=Hi%20Radhey%2C%0A%0AMy%20business%3A%20%0AWhat%20I%20want%20to%20automate%3A%20%0ABest%20time%20to%20talk%3A%20">Book a consultation</a>
+    <a class="btn btn-gold btn-sm nav-cta" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20to%20know%20how%20AI%20can%20help%20my%20business." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> WhatsApp us</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
     </button>
@@ -395,7 +405,7 @@
       <a href="#clinics">Clinics</a>
       <a href="#process">Process</a>
       <a href="#faq">FAQ</a>
-      <a class="btn btn-gold" href="mailto:radheymohangulati65@gmail.com?subject=Free%20consultation%20-%20Ramo%20Technologies&amp;body=Hi%20Radhey%2C%0A%0AMy%20business%3A%20%0AWhat%20I%20want%20to%20automate%3A%20%0ABest%20time%20to%20talk%3A%20">Book a free consultation</a>
+      <a class="btn btn-gold" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20to%20know%20how%20AI%20can%20help%20my%20business." target="_blank" rel="noopener"><svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Chat on WhatsApp</a>
     </div>
   </div>
 </header>
@@ -415,8 +425,8 @@
       <h1 class="display">Every enquiry, answered <em>in seconds.</em></h1>
       <p class="lede">Ramo Technologies builds WhatsApp assistants that reply instantly in your customer's own language, book site visits and appointments, follow up on every lead, and brief you every evening.</p>
       <div class="ctas">
-        <a class="btn btn-gold" href="mailto:radheymohangulati65@gmail.com?subject=Free%20consultation%20-%20Ramo%20Technologies&amp;body=Hi%20Radhey%2C%0A%0AMy%20business%3A%20%0AWhat%20I%20want%20to%20automate%3A%20%0ABest%20time%20to%20talk%3A%20">
-          Book a free consultation
+        <a class="btn btn-gold" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20to%20know%20how%20AI%20can%20help%20my%20business." target="_blank" rel="noopener">
+          <svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Chat on WhatsApp
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
         <a class="btn btn-line" href="#solutions">Explore solutions</a>
@@ -552,11 +562,11 @@
           </ul>
         </div>
         <div class="feat-cta reveal">
-          <a class="btn btn-ink" href="mailto:radheymohangulati65@gmail.com?subject=Demo%20-%20Real%20estate%20assistant">
-            Book a demo call
+          <a class="btn btn-ink" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%20run%20a%20real%20estate%20business%20and%20would%20like%20a%20demo." target="_blank" rel="noopener">
+            <svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Get a real-estate demo
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <small>Free · 20 minutes · on video</small>
+          <small>Free · 20 minutes · on WhatsApp</small>
         </div>
       </div>
 
@@ -646,11 +656,11 @@
           <div><b>Never gives medical advice</b><span>Treatment and diagnosis questions always go to your doctors. The assistant only shares what your clinic has approved.</span></div>
         </div>
         <div class="feat-cta reveal">
-          <a class="btn btn-gold" href="mailto:radheymohangulati65@gmail.com?subject=Demo%20-%20Clinic%20assistant">
-            Book a clinic demo
+          <a class="btn btn-gold" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%20run%20a%20clinic%20and%20would%20like%20a%20demo." target="_blank" rel="noopener">
+            <svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Get a clinic demo
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <small>Free · 20 minutes · on video</small>
+          <small>Free · 20 minutes · on WhatsApp</small>
         </div>
       </div>
     </div>
@@ -702,7 +712,7 @@
     <div>
       <span class="label reveal">Questions</span>
       <h2 class="display reveal">Good questions, <em>straight answers.</em></h2>
-      <p class="lede reveal">Anything else? Book a free consultation and ask us directly.</p>
+      <p class="lede reveal">Anything else? Message us on WhatsApp and ask us directly.</p>
     </div>
     <div class="faq">
       <details class="reveal"><summary>Do I need any technical knowledge?</summary><p>None at all. We set everything up for you. You keep using WhatsApp and a simple dashboard, just like today.</p></details>
@@ -725,14 +735,14 @@
   <div class="wrap">
     <span class="label reveal">The time is now</span>
     <h2 class="display reveal">AI won't replace your&nbsp;business.<br> <em>A business using AI&nbsp;will.</em></h2>
-    <p class="lede reveal">Bring AI into your business before your competitors do. Book a free 20-minute video consultation and see the assistant working for a business like yours.</p>
+    <p class="lede reveal">Bring AI into your business before your competitors do. Message us on WhatsApp for a free 20-minute consultation and see the assistant working for a business like yours.</p>
     <div class="ctas reveal">
-      <a class="btn btn-gold" href="mailto:radheymohangulati65@gmail.com?subject=Free%20consultation%20-%20Ramo%20Technologies&amp;body=Hi%20Radhey%2C%0A%0AMy%20business%3A%20%0AWhat%20I%20want%20to%20automate%3A%20%0ABest%20time%20to%20talk%3A%20">
-        Book a free consultation
+      <a class="btn btn-gold" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20to%20know%20how%20AI%20can%20help%20my%20business." target="_blank" rel="noopener">
+        <svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Chat on WhatsApp
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
       </a>
     </div>
-    <p class="fine reveal">or write to radheymohangulati65@gmail.com</p>
+    <p class="fine reveal">We usually reply within a few hours · or email radheymohangulati65@gmail.com</p>
   </div>
 </section>
 
@@ -776,6 +786,7 @@
       <div>
         <h4>Contact</h4>
         <ul>
+          <li><a href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20to%20know%20how%20AI%20can%20help%20my%20business." target="_blank" rel="noopener">WhatsApp: +91 88102 32404</a></li>
           <li><a href="mailto:radheymohangulati65@gmail.com">radheymohangulati65@gmail.com</a></li>
           <li>Delhi, India</li>
           <li><a href="privacy.html">Privacy Policy</a></li>
@@ -789,16 +800,11 @@
   </div>
 </footer>
 
+<a class="wa-float" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20to%20know%20how%20AI%20can%20help%20my%20business." target="_blank" rel="noopener" aria-label="Chat with Ramo Technologies on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+
 <script>
-  // Paste your Google Calendar booking-page link here. Until then, the buttons open an email to you.
-  var BOOKING_URL = "";
   (function () {
     document.body.classList.remove("no-js");
-    if (BOOKING_URL) {
-      document.querySelectorAll('a[href^="mailto:"][href*="subject="]').forEach(function (a) {
-        a.href = BOOKING_URL; a.target = "_blank"; a.rel = "noopener";
-      });
-    }
     var nav = document.getElementById("nav");
     var btn = document.getElementById("menuBtn");
     function setMenu(open) {
