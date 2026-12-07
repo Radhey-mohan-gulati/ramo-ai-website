@@ -214,19 +214,13 @@
   .walk-copy { max-width: 860px; border-bottom: 0; }
   .walk-note { margin: 18px 0 0; font-size: 14px; color: var(--ink-muted); }
   .walk .feat-cta { margin-top: 28px; }
-  .walk-media { display: flex; gap: 18px; align-items: flex-start; margin-top: 30px; }
+  .walk-media { margin-top: 30px; max-width: 1040px; }
   .walk-media figure { margin: 0; min-width: 0; }
-  .walk-wide { flex: 1.7778 1 0; }
-  .walk-reel { flex: .5625 1 0; }
-  .walk-media video { display: block; width: 100%; height: auto; border-radius: 20px; background: #111114; border: 1px solid rgba(201,164,92,.28); box-shadow: 0 40px 80px -40px rgba(20,14,4,.55); }
-  .walk-wide video { aspect-ratio: 16 / 9; }
-  .walk-reel video { aspect-ratio: 9 / 16; }
+  .walk-media video { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; background: #111114; border: 1px solid rgba(201,164,92,.28); box-shadow: 0 40px 80px -40px rgba(20,14,4,.55); }
   .walk-media figcaption { margin-top: 10px; font-size: 13px; letter-spacing: .02em; color: var(--ink-muted); }
-  @media (max-width: 900px) {
-    /* tablets in portrait and phones: stack, so the Reel keeps usable controls */
-    .walk-media { flex-direction: column; gap: 26px; }
-    .walk-wide { flex: none; width: 100%; }
-    .walk-reel { flex: none; width: min(320px, 100%); align-self: center; }
+  @media (max-width: 640px) {
+    .walk-media { margin-top: 24px; }
+    .walk-media video { border-radius: 14px; }
   }
 
   /* dashboard */
@@ -638,12 +632,6 @@
             <source src="video/walkthrough-sample.mp4" type="video/mp4">
           </video>
           <figcaption>Sample walkthrough with floor plan · 88 sec · for YouTube &amp; websites</figcaption>
-        </figure>
-        <figure class="walk-reel">
-          <video controls playsinline preload="none" poster="img/walkthrough-reel-poster.webp" aria-label="Sample vertical Reel of the same apartment">
-            <source src="video/walkthrough-reel.mp4" type="video/mp4">
-          </video>
-          <figcaption>Reel · 42 sec · Instagram &amp; WhatsApp</figcaption>
         </figure>
       </div>
     </div>
