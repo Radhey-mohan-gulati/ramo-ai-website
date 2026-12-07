@@ -209,6 +209,26 @@
   .feat-cta { margin-top: 40px; display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
   .feat-cta small { color: var(--ink-muted); font-size: 14px; }
 
+  /* AI walkthrough videos */
+  .walk { margin-top: clamp(56px, 7vw, 96px); }
+  .walk-copy { max-width: 860px; border-bottom: 0; }
+  .walk-note { margin: 18px 0 0; font-size: 14px; color: var(--ink-muted); }
+  .walk .feat-cta { margin-top: 28px; }
+  .walk-media { display: flex; gap: 18px; align-items: flex-start; margin-top: 30px; }
+  .walk-media figure { margin: 0; min-width: 0; }
+  .walk-wide { flex: 1.7778 1 0; }
+  .walk-reel { flex: .5625 1 0; }
+  .walk-media video { display: block; width: 100%; height: auto; border-radius: 20px; background: #111114; border: 1px solid rgba(201,164,92,.28); box-shadow: 0 40px 80px -40px rgba(20,14,4,.55); }
+  .walk-wide video { aspect-ratio: 16 / 9; }
+  .walk-reel video { aspect-ratio: 9 / 16; }
+  .walk-media figcaption { margin-top: 10px; font-size: 13px; letter-spacing: .02em; color: var(--ink-muted); }
+  @media (max-width: 900px) {
+    /* tablets in portrait and phones: stack, so the Reel keeps usable controls */
+    .walk-media { flex-direction: column; gap: 26px; }
+    .walk-wide { flex: none; width: 100%; }
+    .walk-reel { flex: none; width: min(320px, 100%); align-self: center; }
+  }
+
   /* dashboard */
   .dash { background: #111114; color: var(--light); border: 1px solid rgba(201,164,92,.28); border-radius: 28px; padding: 26px; box-shadow: 0 50px 100px -40px rgba(20,14,4,.55); }
   .dash-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
@@ -501,6 +521,7 @@
           <li><span>i</span>Lead-to-Site-Visit Engine</li>
           <li><span>ii</span>Follow-up &amp; Reactivation</li>
           <li><span>iii</span>Owner's Daily Report &amp; Dashboard</li>
+          <li><span>iv</span>AI Walkthrough Videos</li>
         </ol>
         <span class="go">Explore <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
@@ -584,6 +605,46 @@
           <div class="row"><span class="av">KJ</span><span class="who"><b>Kavita J.</b><small>Just browsing</small></span><span class="tag cold">Cold</span></div>
           <div class="report">📊 <b>Daily report</b><br>23 new leads · 6 hot · 4 visits booked · 3 with no follow-up · Best source: Facebook ads</div>
         </div>
+      </div>
+    </div>
+
+    <!-- AI WALKTHROUGH VIDEOS -->
+    <div class="walk" id="walkthrough">
+      <div class="feat walk-copy reveal">
+        <div class="feat-top"><span class="n">iv.</span><h3>AI Property Walkthrough Videos</h3><span class="flagship">New</span></div>
+        <p class="muted">Send us the photos and floor plan of your flat or project. Our AI turns them into a video that starts on the floor plan, then walks through every room, end to end, with an English voiceover, music and a "Book your site visit" ending.</p>
+        <ul class="ticks">
+          <li>Made from your photos and floor plan</li>
+          <li>Animated floor plan with the walking route</li>
+          <li>Every room, end to end, balcony included</li>
+          <li>"You are here" map in every room</li>
+          <li>Professional English voiceover and music</li>
+          <li>Room names, price and your brand</li>
+          <li>16:9 video for YouTube and your website</li>
+          <li>9:16 Reel for Instagram and WhatsApp Status</li>
+        </ul>
+        <p class="walk-note">Only what's in your photos: no rooms or features are invented, and every video is labelled "AI-enhanced".</p>
+        <div class="feat-cta">
+          <a class="btn btn-ink" href="https://wa.me/918810232404?text=Hi%20Ramo%20Technologies%2C%20I%27d%20like%20an%20AI%20walkthrough%20video%20for%20my%20property." target="_blank" rel="noopener">
+            <svg class="wa-ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg> Get a walkthrough video
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <small>Send your photos on WhatsApp</small>
+        </div>
+      </div>
+      <div class="walk-media reveal">
+        <figure class="walk-wide">
+          <video controls playsinline preload="none" poster="img/walkthrough-poster.webp" aria-label="Sample AI walkthrough video of a 1 BHK apartment with its floor plan">
+            <source src="video/walkthrough-sample.mp4" type="video/mp4">
+          </video>
+          <figcaption>Sample walkthrough with floor plan · 88 sec · for YouTube &amp; websites</figcaption>
+        </figure>
+        <figure class="walk-reel">
+          <video controls playsinline preload="none" poster="img/walkthrough-reel-poster.webp" aria-label="Sample vertical Reel of the same apartment">
+            <source src="video/walkthrough-reel.mp4" type="video/mp4">
+          </video>
+          <figcaption>Reel · 42 sec · Instagram &amp; WhatsApp</figcaption>
+        </figure>
       </div>
     </div>
   </div>
